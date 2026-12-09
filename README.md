@@ -111,7 +111,7 @@ A future LLM-assisted review step could help classify ambiguous wrapped rows, ma
 
 ## QA and verification
 
-The command prints counts and warnings. The `QA_Report` worksheet retains warnings in the workbook. The default count check expects 19 PDFs/products, based on the supplied project brief; change it only if the actual input set differs.
+The command prints counts and warnings. The `QA_Report` worksheet retains warnings in the workbook. The default count check expects 20 PDFs/products, based on the supplied project brief; change it only if the actual input set differs.
 
 The integration tests check the expected product count, duplicate titles, and selected reference values where the corresponding product/column exists. They are checks against the supplied project context, not a substitute for reviewing every extracted row against its source PDF.
 
